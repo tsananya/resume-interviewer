@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# project-specific
+*.pdf
+uploads/
+chroma_db/
