@@ -1,5 +1,4 @@
 # Dev Log
-
 ## Day 
 
 **Goal:**
@@ -41,16 +40,23 @@
 
 ## Day 2 - 16 Dec 2026
 
-**Goal:**Read text from pdf usingPyMuPdf
+**Goal:**Read text from pdf usingPyMuPdf and tested gemini api workin
 
-**Done:**
+**Done:**Created app/extract.py and opened pdf using pymupdf.open().Added a function that returns the resume text, to loop over the pages used get_text().
+-one line about the first Gemini API call working(installed google genai and in test_gemini.py tested its working using code from google ai studio api to make first call)
 
-**Learned:**
+**Learned:** print only shows value on screen but return gives it back to the code that called the function.
+- A function should use its input (`path`) instead of a hardcoded file name, so it works for any file.
+- PDF text comes out in the order it is stored, so bullets can appear on their own line above their text.
+-API key tells Google who I am. It's secret, so I keep it in a Codespaces secret and never in my code.
+-Client: the waiter. genai.Client() is the object that carries your request to Google and brings the answer back. It finds your membership card (GEMINI_API_KEY) by itself.
+-A request sends the model name and my question (input) to Gemini, and the answer comes back in the `interaction` variable.
 
 **Broke / stuck:**
 
 
 **Next:**
+
 
 
 ## Day 1 - 12 Dec 2026
